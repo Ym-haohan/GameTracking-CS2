@@ -1835,7 +1835,7 @@
 		}
 		m_nPrimaryAmmoType = "BULLET_PLAYER_9MM"
 		m_nSecondaryAmmoType = "BULLET_PLAYER_9MM"
-		m_nPrice = 1400
+		m_nPrice = 1350
 		m_nRecoilSeed = 61649
 		m_szAnimSkeleton = resource_name:"animation/skeletons/weapons/mp5sd.vnmskel"
 		m_vecMuzzlePos0 = [ 38.905, -5.166, -4.33 ]
@@ -2148,7 +2148,7 @@
 			smg = true
 		}
 		m_nKillAward = 600
-		m_nDamage = 27
+		m_nDamage = 29
 		m_iMaxClip1 = 64
 		m_iMaxClip2 = 0
 		m_iDefaultClip1 = -1
@@ -4717,7 +4717,7 @@
 		}
 		m_nKillAward = 300
 		m_nDamage = 38
-		m_iMaxClip1 = 20
+		m_iMaxClip1 = 25
 		m_iMaxClip2 = 0
 		m_iDefaultClip1 = -1
 		m_iDefaultClip2 = -1
