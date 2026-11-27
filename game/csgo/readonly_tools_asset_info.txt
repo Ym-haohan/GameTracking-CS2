@@ -142261,4 +142261,3 @@ models/de_cbble/cbble_window_wood_05/cbble_window_wood_breakable_37_by_54/piece.
 models/de_cbble/cbble_window_wood_05/cbble_window_wood_breakable_34_by_36/piece.vmdl
 models/de_cbble/windows/cbble_window_breakable_44_by_44/piece.vmdl
 models/de_cbble/doors/cbble_door_03/cbble_door_03_left_lp.vmdl
-models/de_cbble/doors/cbble_door_03/cbble_door_03_right_lp.vmdl

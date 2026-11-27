@@ -11716,7 +11716,7 @@ Body Component Scriptdesc
 Body Group Name
 Body Group Value
 BodyGroup: Group = %s, Choice = %s
-Bogus HostageStateChanged %d\n
+Bogus HostageStateChanged %d
 BombAbove
 BombBelow
 BombBlast
